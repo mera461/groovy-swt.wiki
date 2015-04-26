@@ -55,11 +55,21 @@ Groovy-swt is not platform dependent, but SWT is. So you need to make sure that 
 
 ## Releases
 See the [[https://github.com/mera461/groovy-swt/blob/master/Changelog.txt|changelog]] for changes.
+
+### 0.8
+* Updated to eclipse 4.4
+* Updated to gradle 2.1
+
+### 0.7
+* Updated to eclipse 4.2
+* Updated to groovy 2
+* Updated to gradle build
+
 ### 0.5:
 Updated to eclipse 3.5 (see the changelog for all the other changes)
-* groovy-swt-0.5 with all eclipse libraries and the windows version of SWT: groovy-swt-0.5-windows-all.jar
-* groovy-swt-0.5 with all eclipse libraries but no SWT: groovy-swt-0.5-without-swt.jar
-* groovy-swt-0.5 examples: groovy-swt-0.5-examples.zip
+* groovy-swt-0.5 with all eclipse libraries and the windows version of SWT: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-windows-all.jar|groovy-swt-0.5-windows-all.jar]]
+* groovy-swt-0.5 with all eclipse libraries but no SWT: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-without-swt.jar|groovy-swt-0.5-without-swt.jar]]
+* groovy-swt-0.5 examples: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-examples.zip|groovy-swt-0.5-examples.zip]]
 
 Please note the 0.5 was completely re-written to use FactoryBuilderSupport (to be able to be included in griffon), so there may be a few inconsistencies with version 0.3, but if you find any then please let me know. You can see the changelog for a list of all the changes.
 
