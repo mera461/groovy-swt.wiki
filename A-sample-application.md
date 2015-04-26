@@ -65,4 +65,4 @@ Here is an extract from a basic TextEditor that shows how to use the JFace build
 
 Simple isn't it? :smiley:
 
-For the complete code see [[https://github.com/mera461/groovy-swt/blob/master/src/examples/groovy/jface/examples/texteditor/TextEditor.groovy|source]] or the attached snapshot.
+For the complete code see [source](https://github.com/mera461/groovy-swt/blob/master/src/examples/groovy/jface/examples/texteditor/TextEditor.groovy) or the attached snapshot.
