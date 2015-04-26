@@ -1,8 +1,8 @@
-The groovy-swt binding framework is inspired by the swing binding framework, but is based on the jface databinding. It is not meant to be a replacement of the jface databinding, and does not include all the features of the jface databinding. Think of it as an easy shortcut covering most cases, so you may still have to revert to the jface databinding framework.
+The groovy-swt binding framework is inspired by the swing binding framework, but is based on the jface databinding. It is not meant to be a replacement of the [jface databinding](http://wiki.eclipse.org/index.php/JFace_Data_Binding), and does not include all the features of the jface databinding. Think of it as an easy shortcut covering most cases, so you may still have to revert to the jface databinding framework.
 
 ##An Appetizer
 
-Here is just a simple example from the included examples:
+Here is just a simple example from the included [examples](https://github.com/mera461/groovy-swt/blob/master/src/examples/groovy/jface/examples/databinding/Simple01withBind.groovy):
 ```groovy
 person = new Person01(firstName:'John', lastName:'Doo', gender:'Male', age:12, married:true)
 .....
@@ -25,8 +25,8 @@ Properties:
 * childrenProperty:Used in TreeViewers to specify the children property of the model object.
 * target: the widget you are binding to.
 * targetProperty: the widget property you are binding to.
-* model2target: a UpdateValueStrategyallowing you to specify validators, converter, etc.
-* target2model: a UpdateValueStrategyallowing you to specify validators, converter, etc.
+* model2target: a [UpdateValueStrategy](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/reference/api/org/eclipse/core/databinding/UpdateValueStrategy.html) allowing you to specify validators, converter, etc.
+* target2model: a [UpdateValueStrategy](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/reference/api/org/eclipse/core/databinding/UpdateValueStrategy.html) allowing you to specify validators, converter, etc.
 * closure: a simple way to create ComputedValues.
 
 ## Builder styles
