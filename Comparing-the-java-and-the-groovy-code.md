@@ -1,6 +1,6 @@
 To show how to use the the JFace builder I converted a couple of applications from the standard SWT example set:
-* TextEditor: A simple application showing how to use menubar, toolbar and a StyledText.
-* AddressBook: A more complete application with a simple addressbook. Shows how to use toolbars, tables, sorting,  Search dialogs, editing, copy/paste
+* [TextEditor](https://github.com/mera461/groovy-swt/tree/master/src/examples/groovy/jface/examples/texteditor): A simple application showing how to use menubar, toolbar and a StyledText.
+* [AddressBook](https://github.com/mera461/groovy-swt/tree/master/src/examples/groovy/jface/examples/addressbook): A more complete application with a simple addressbook. Shows how to use toolbars, tables, sorting,  Search dialogs, editing, copy/paste
 
 I have on purpose changed the application code as little as possible (only to make work in Groovy), and with the main focus to change the creation of the GUI to show how to use the JFace builder. But it also shows how much easier it is to use the JFace builder.
 
