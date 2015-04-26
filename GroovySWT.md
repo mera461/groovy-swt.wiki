@@ -54,7 +54,7 @@ For a comparison of the groovy and java code see here or see the latest code in 
 Groovy-swt is not platform dependent, but SWT is. So you need to make sure that you are running a SWT matching the platform you are running the application on. You can download the appropriate SWT version at eclipse (select the eclipse version, find the heading "SWT Binary and Source", and download the SWT for your platform)
 
 ## Releases
-See the [[https://github.com/mera461/groovy-swt/blob/master/Changelog.txt|changelog]] for changes.
+See the [changelog](https://github.com/mera461/groovy-swt/blob/master/Changelog.txt) for changes.
 
 ### 0.8
 * Updated to eclipse 4.4
@@ -67,9 +67,9 @@ See the [[https://github.com/mera461/groovy-swt/blob/master/Changelog.txt|change
 
 ### 0.5:
 Updated to eclipse 3.5 (see the changelog for all the other changes)
-* groovy-swt-0.5 with all eclipse libraries and the windows version of SWT: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-windows-all.jar|groovy-swt-0.5-windows-all.jar]]
-* groovy-swt-0.5 with all eclipse libraries but no SWT: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-without-swt.jar|groovy-swt-0.5-without-swt.jar]]
-* groovy-swt-0.5 examples: [[https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-examples.zip|groovy-swt-0.5-examples.zip]]
+* groovy-swt-0.5 with all eclipse libraries and the windows version of SWT: [groovy-swt-0.5-windows-all.jar](https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-windows-all.jar)
+* groovy-swt-0.5 with all eclipse libraries but no SWT: [groovy-swt-0.5-without-swt.jar](https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-without-swt.jar)
+* groovy-swt-0.5 examples: [groovy-swt-0.5-examples.zip](https://github.com/mera461/groovy-swt/blob/master/dist/groovy-swt-0.5-examples.zip)
 
 Please note the 0.5 was completely re-written to use FactoryBuilderSupport (to be able to be included in griffon), so there may be a few inconsistencies with version 0.3, but if you find any then please let me know. You can see the changelog for a list of all the changes.
 
@@ -77,7 +77,7 @@ Another major new feature in version 0.5 is the binding framework (build on top 
 
 ### 0.3:
 The sources (and README.txt telling you how to set up the libraries and dll's) can be found here at github:
-* [[https://github.com/mera461/groovy-swt|groovy-swt]]
+* [groovy-swt](https://github.com/mera461/groovy-swt)
 
 The jar file compiled against Eclipse SDK 3.3 jars can be found attached:
 * groovy-swt-0.3.jar
